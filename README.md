@@ -1,8 +1,16 @@
 <div align="center">
 
+
+<img width="2064" height="1152" alt="mgr" src="https://github.com/user-attachments/assets/16778351-61c3-4be2-a587-b0b13cb09eeb" />
+
+
 # ⚔️ Metal Gear Rising: Revengeance VR (MGRVR)
 
 **Play METAL GEAR RISING: REVENGEANCE (PC) in VR, on the GOTGVR / XrBridge VR framework**
+
+<img width="9428" height="1467" alt="MGRVR_20261128_023950" src="https://github.com/user-attachments/assets/a660a606-d694-41db-ae5a-ff43b4820141" />
+
+
 
 ![version](https://img.shields.io/badge/version-0.3.1--alpha-8e44ad) ![xr](https://img.shields.io/badge/OpenXR-SteamVR%20%7C%20Pimax%20%7C%20Quest%20%7C%20VDXR%20%7C%20WMR-555)
 
